@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkhackathon_q_4_website=globalThis.webpackChunkhackathon_q_4_website||[]).push([[235],{8552:a=>{a.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);
